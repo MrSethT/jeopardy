@@ -5,6 +5,7 @@
     {
       "name": "A PARTS OF SPEECH*",
       "help": "https://cryptii.com/",
+      "skip": true,
       "clues": [
         {
           "clue": "Lenore Sellers<br/> Pittsburgh<br/> pizza",
@@ -41,30 +42,30 @@
           "question": "Who is Bro. Joey?"
         },
         {
-          "clue": "This is what chapter of the Bible the lesson covered",
-          "question": "Who is 2 Corinthians 9?",
+          "clue": "This is who wrote the book of Ephesians",
+          "question": "Who is Paul?",
           "hint": ""
         },
         {
-          "clue": "This is the city/church that needed help in the lesson",
-          "question": "Who is Jerusalem?",
+          "clue": "This is what we know is God's wil for you",
+          "question": "What is to be holy?",
           "hint": ""
         },
         {
-          "clue": "A correct motivation is a very important part of this act of worship",
-          "question": "What is giving?",
+          "clue": "This is the secret or purpose of life",
+          "question": "What is to bring honor and glory to God",
           "hint": ""
         },
         {
-          "clue": "These is another name fo a short verse that gives thanks",
-          "question": "What is a doxology?",
+          "clue": "These is the chapter the quarter verse is in",
+          "question": "What is a Ephesians 5?",
           "hint": ""
         }
       ]
     },
     {
       "name": "Around GSBC",
-      "skip": false,
+      "skip": true,
       "clues": [
         {
           "clue": "Important event will next be held next Saturday, November 14 22 at 10:30 am",
@@ -92,33 +93,33 @@
       ]
     },
     {
-      "name": "Football Rhyme Time",
-      "skip": true,
+      "name": "Christmas Rhyme Time",
+      "skip": false,
       "clues": [
         {
-          "clue": "This is long yellow fruit put on to get ready for bed",
-          "question": "What is a banana pajamas?",
-          "hint": "🍌🛌"
+          "clue": "This is a Christmas pine you got without paying a single penny",
+          "question": "What is a free tree?",
+          "hint": "🆓🎄"
         },
         {
-          "clue": "This a person who steals the large gourd that grows on a scrambling vine plant",
-          "question": "What is a mellon felon?",
-          "hint": "🍉🍉"
+          "clue": "This is the ledge where one of Santa's little helpers likes to sit",
+          "question": "What is an elf shelf?",
+          "hint": "🧝📚"
         },
         {
-          "clue": "This is a large teardrop-shaped fruit produced by the Ficus carica tree",
-          "question": "What is a big fig?",
-          "hint": ""
+          "clue": "This is Santa's ride after it's been painted a dull, cloudy color",
+          "question": "What is a grey sleigh?",
+          "hint": "🩶🛷"
         },
         {
-          "clue": "The place near the ocean where you find fuzzy skin fruit with a hard, grooved pit.",
-          "question": "What is a peach beach?",
-          "hint": "🍑🏖️"
+          "clue": "This is what one of Santa's reindeer left behind after eating too many Christmas cookies",
+          "question": "What is Comet vomit?",
+          "hint": "☄️🦌🤮"
         },
         {
-          "clue": "This is the boat that takes the little red fruits across the river",
-          "question": "What is a cherry ferry?",
-          "hint": "🍒⛴️"
+          "clue": "This is a cheerful, happy plant with prickly leaves and red berries",
+          "question": "What is a jolly holly?",
+          "hint": "😄🌿"
         }
       ]
     },
@@ -154,8 +155,8 @@
       ]
     },
     {
-      "name": "Ethan",
-      "skip": true,
+      "name": "Jay",
+      "skip": false,
       "clues": [
         {
           "clue": "This is what color socks {name} is wearing",
@@ -166,7 +167,7 @@
           "question": "What is...👀?"
         },
         {
-          "clue": "This is {name}'s favorite food",
+          "clue": "This is what {name} wants for Christmas",
           "question": "What is...👀?",
           "hint": ""
         },
@@ -183,103 +184,106 @@
       ]
     },
     {
-      "name": "Football Jokes",
+      "name": "Christmas Jokes",
       "skip": false,
       "clues": [
         {
-          "clue": "This is why the football team went to the bank",
-          "question": "What is to get their quarterback?",
-          "hint": ""
+          "clue": "This is what Santa's elves learn in school",
+          "question": "What is the elf-abet?",
+          "hint": "🧝🔤"
         },
         {
-          "clue": "This is why football players can't wear glasses on the field",
-          "question": "What is because it's a contact sport?",
-          "hint": ""
+          "clue": "This is what you get when you cross a snowman with a vampire",
+          "question": "What is frostbite?",
+          "hint": "⛄🧛"
         },
         {
-          "clue": "This is why Cinderella was such a lousy football player",
-          "question": "What is because she kept running away from the ball?",
-          "hint": ""
+          "clue": "This is why Christmas trees are so bad at knitting",
+          "question": "What is because they keep dropping their needles?",
+          "hint": "🎄🧶"
         },
         {
-          "clue": "This is what state football players go when they need a new uniform",
-          "question": "What is New Jersey?",
-          "hint": ""
+          "clue": "This is what the reindeer said before telling a joke",
+          "question": "What is \"This one will sleigh you\"?",
+          "hint": "🦌🛷😂"
         },
         {
-          "clue": "This is what the receiver said to the football",
-          "question": "What is I'll catch you later?",
-          "hint": ""
+          "clue": "This is what you call Santa when he has no money",
+          "question": "What is Saint Nickel-less?",
+          "hint": "🎅🪙❌"
         }
       ]
     },
     {
-      "name": "NUMBER PATTERNS*",
+      "name": "Respond Like a Pirate",
       "skip": false,
+      "help": "https://j-archive.com/showgame.php?game_id=8640",
       "clues": [
         {
-          "clue": "400, 200, 100, 50, __, ",
-          "question": "What is 25?",
-          "hint": "dividing by 2 each time"
+          "clue": "This fast food chain, known for roast beef sandwiches and curly fries, once sold dog toys shaped like its food",
+          "question": "What is Arby's?",
+          "hint": "🏴‍☠️🥪🍟"
         },
         {
-          "clue": "5, 8, 11, 14, 17, __",
-          "question": "What is 20?",
-          "hint": "adding 3 each time"
+          "clue": "It's the smallest and shallowest of the world's oceans, up near the North Pole",
+          "question": "What is the Arctic?",
+          "hint": "🏴‍☠️🧊🐻‍❄️"
         },
         {
-          "clue": "12, 34, 56, 78, ___",
-          "question": "What is 100?",
-          "hint": " adding 22 each time"
+          "clue": "Indiana Jones teaches this subject, the study of ancient people through the things they left behind",
+          "question": "What is archaeology?",
+          "hint": "🏴‍☠️🦴⛏️"
         },
         {
-          "clue": "1, 1, 2, 3, 5, 8, __",
-          "question": "What is 13?",
-          "hint": "Fibonacci sequence"
+          "clue": "This English soccer team, nicknamed \"The Gunners\", has a cannon in its logo",
+          "question": "What is Arsenal?",
+          "hint": "🏴‍☠️⚽💥"
         },
         {
-          "clue": "1, 4, 9, 16, 25, __",
-          "question": "What is 36?",
-          "hint": "squaring the numbers"
+          "clue": "The tango was born in this South American country, home to the World Tango Museum",
+          "question": "What is Argentina?",
+          "hint": "🏴‍☠️💃🧉"
         }
       ]
     },
     {
-      "name": "Who's that Book of the Bible!?",
+      "name": "Who's that Christmas song",
       "skip": false,
-      "help": "https://www.textstudio.com/logo/pokemon-3d-text-318",
       "clues": [
         {
-          "image": "images/numbers.jpeg",
-          "imageQ": "images/numbers.jpeg",
-          "clue": "This is that Book of the Bible",
-          "question": "Who is Numbers?"
-        },
-        {
-          "image": "images/2kings.jpeg",
-          "imageQ": "images/2kings.jpeg",
-          "clue": "This is that Book of the Bible",
-          "question": "Who is 2 Kings?"
-        },
-        {
-          "image": "images/hebrews.jpeg",
-          "imageQ": "images/hebrews.jpeg",
-          "clue": "This is that Book of the Bible",
-          "question": "Who is the Book of Hebrews?",
+          "image": "images/silent night.jpeg",
+          "imageQ": "images/silent night.jpeg",
+          "clue": "This is that Christmas song",
+          "question": "What is \"Silent Night\"?",
           "hint": ""
         },
         {
-          "image": "images/songsofsolomon.jpeg",
-          "imageQ": "images/songsofsolomon.jpeg",
-          "clue": "This is that Book of the Bible",
-          "question": "Who is Songs of Solomon?"
+          "image": "images/we three kings.jpeg",
+          "imageQ": "images/we three kings.jpeg",
+          "clue": "This is that Christmas song",
+          "question": "What is \"We Three Kings\"?",
+          "hint": ""
         },
         {
-          "image": "images/mark.jpeg",
-          "imageQ": "images/mark.jpeg",
-          "clue": "This is that Book of the Bible",
-          "question": "Who is the Gospel of Mark?",
-          "hint": "🐟"
+          "image": "images/go tell.jpeg",
+          "imageQ": "images/go tell.jpeg",
+          "clue": "This is that Christmas song",
+          "question": "What is \"Go Tell It on the Mountain\"?",
+          "hint": ""
+        },
+        {
+          "image": "images/anges we have heard.jpeg",
+          "imageQ": "images/anges we have heard.jpeg",
+          "clue": "This is that Christmas song",
+          "question": "What is \"Angels We Have Heard on High\"?",
+          "hint": ""
+        },
+        {
+          "image": "images/I heard the bells.jpeg",
+          "imageQ": "images/I heard the bells.jpeg",
+          "clue": "This is that Christmas song",
+          "question": "What is \"I Heard the Bells on Christmas Day\"?",
+          "hint": ""
         }
       ]
     }
