@@ -1,3 +1,10 @@
+// Make text safe to put inside a double-quoted HTML attribute
+function escAttr(s) {
+  return String(s ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/"/g, "&quot;");
+}
+
 var Memory = {
   init: function (categories, final) {
     this.roundValue = 200;
@@ -359,11 +366,11 @@ var Memory = {
           '" data-is-daily-double="' +
           (ans.isDailyDouble ? "true" : "false") +
           '" data-q="' +
-          ans.question +
+          escAttr(ans.question) +
           '" data-hint="' +
-          ans.hint +
+          escAttr(ans.hint) +
           '" data-qi="' +
-          (ans.imageQ ?? "") +
+          escAttr(ans.imageQ) +
           '">';
         frag += '<div class="inside">';
 
